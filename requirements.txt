@@ -1,0 +1,27 @@
+# Python >= 3.9
+#
+# Install PyTorch FIRST with the command for your OS and CUDA version from
+# https://pytorch.org/get-started/locally/  (a plain "pip install torch" may give
+# a CPU-only build). Then:  pip install -r requirements.txt
+
+# Deep learning
+torch>=1.13          # torch.load(weights_only=...) in landcover/model.py
+torchinfo            # model summary (03_train.py)
+tensorboard          # training curves (torch.utils.tensorboard)
+
+# Numerics and machine learning
+numpy
+pandas
+scipy                # spline window for smooth blending
+scikit-learn>=1.2    # OneHotEncoder(sparse_output=...), class weights, train/validation split
+patchify             # cut images into patches and stitch them back
+tqdm                 # progress bar of the smooth blending
+
+# Geospatial (rasterio and geopandas depend on GDAL; recent pip wheels include it,
+# otherwise install them from conda-forge)
+rasterio
+geopandas
+shapely
+
+# Plots
+matplotlib

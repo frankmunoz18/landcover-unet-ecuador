@@ -1,0 +1,11 @@
+class_id,name,r,g,b,name_en
+0,unlabeled,0,0,0,unlabeled
+1,cultivo,189,190,190,crops
+2,vegetacion_herbacea,38,155,0,herbaceous vegetation
+3,infraestructura,250,183,33,infrastructure
+4,bosque,242,254,42,forest
+5,pasto,0,252,34,pasture
+6,plantacion_forestal,8,252,253,forest plantation
+7,matorral,51,179,253,shrubland
+8,paramo,255,39,252,paramo (high-Andean grassland)
+9,suelo_aereal,255,43,24,bare soil / eroded areas

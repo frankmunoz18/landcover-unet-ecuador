@@ -1,0 +1,1546 @@
+######PRUEBA: TODOS CANTONES ####
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+albarrada = np.array([74, 159, 198])
+area_inundacion = np.array([238, 227, 141])
+area_pro_erosion = np.array([111, 169, 145])
+area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+balsa = np.array([158, 95, 83])
+#bambu = np.array([93, 89, 167])
+banano = np.array([234, 197, 139])
+banco_arena = np.array([197, 194, 88])
+barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+camaronera = np.array([99, 205, 127])
+campamento_empresarial = np.array([144, 139, 233])
+cana_azucar_artesanal = np.array([181, 243, 91])
+cana_azucar_industrial = np.array([102, 110, 161])
+cantera = np.array([61, 136, 81])
+casa_hacienda = np.array([233, 150, 182])
+cementerio = np.array([178, 109, 183])
+#centro_acopio = np.array([169, 124, 227]) 
+centro_poblado = np.array([129, 96, 87])
+complejo_aeroportuario = np.array([208, 154, 248])
+complejo_comercial = np.array([232, 108, 136])
+complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+complejo_militar = np.array([115, 150, 181])
+complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+granja_avicola = np.array([89, 248, 172])
+granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+lago_laguna = np.array([93, 89, 167])
+limon = np.array([160, 67, 178])
+maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+#mandarina = np.array([151, 226, 241])
+manglar_mua = np.array([231, 249, 153])
+manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+mani = np.array([81, 185, 168])
+matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+matorral_hpoa = np.array([194, 68, 115])
+matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+matorral_spoa = np.array([244, 117, 115])
+melina = np.array([236, 126, 185])
+mina = np.array([129, 70, 79])
+miscelaneo_cereales = np.array([140, 216, 121])
+miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+miscelaneo_forestal = np.array([147, 79, 131]) 
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+#pachaco = np.array([235, 156, 220]) 
+palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+pasto_con_frutales = np.array([197, 115, 231])
+pasto_con_maiz = np.array([140, 71, 49])
+piladora = np.array([193, 102, 121]) 
+pimiento = np.array([144, 182, 118])
+piscina_oxidacion = np.array([163, 189, 99])
+pitahaya = np.array([151, 128, 192])
+planta_compostaje = np.array([107, 128, 76])
+planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+red_viaria = np.array([158, 54, 67])
+relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+uva = np.array([238, 218, 97])
+vegetación_arbustiva = np.array([129, 166, 251])
+vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+vegetacion_herbacea_humedal_mua = np.array([148, 187, 70]) 
+vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+vegetacion_herbacea_smea = np.array([170, 130, 98])
+vegetacion_herbacea_smua = np.array([87, 115, 203])
+vegetacion_herbacea_spoa = np.array([184, 139, 63])
+vertedero_basura = np.array([86, 98, 222])
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == albarrada,axis=-1)] = 1
+    label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 4
+    label_seg[np.all(label == arroz,axis=-1)] = 5
+    label_seg[np.all(label == balsa,axis=-1)] = 6
+    #label_seg[np.all(label == bambu,axis=-1)] = 7
+    label_seg[np.all(label == banano,axis=-1)] = 7
+    label_seg[np.all(label == banco_arena,axis=-1)] = 8
+    label_seg[np.all(label == barbecho,axis=-1)] = 9
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 10
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 11
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 12
+    label_seg[np.all(label == bosque_nativo,axis=-1)] = 13
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 14
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 15
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 16
+    label_seg[np.all(label == cacao,axis=-1)] = 17
+    label_seg[np.all(label == cacao_cafe,axis=-1)] = 18
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 19
+    label_seg[np.all(label == cafe,axis=-1)] = 20
+    label_seg[np.all(label == camaronera,axis=-1)] = 21
+    label_seg[np.all(label == campamento_empresarial,axis=-1)] = 22
+    label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 23
+    label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 24
+    label_seg[np.all(label == cantera,axis=-1)] = 25
+    label_seg[np.all(label == casa_hacienda,axis=-1)] = 26
+    label_seg[np.all(label == cementerio,axis=-1)] = 27
+    #label_seg[np.all(label == centro_acopio,axis=-1)] = 29
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 28
+    label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 29
+    label_seg[np.all(label == complejo_comercial,axis=-1)] = 30
+    label_seg[np.all(label == complejo_educacional,axis=-1)] = 31
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 32
+    label_seg[np.all(label == complejo_militar,axis=-1)] = 33
+    label_seg[np.all(label == complejo_recreacional,axis=-1)] = 34
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 37
+    label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 35
+    #label_seg[np.all(label == frejol,axis=-1)] = 39
+    label_seg[np.all(label == granja_avicola,axis=-1)] = 36
+    label_seg[np.all(label == granja_porcina,axis=-1)] = 37
+    label_seg[np.all(label == guadua,axis=-1)] = 38
+    label_seg[np.all(label == lago_laguna,axis=-1)] = 39
+    label_seg[np.all(label == limon,axis=-1)] = 40
+    label_seg[np.all(label == maiz_frejol,axis=-1)] = 41
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 42
+    #label_seg[np.all(label == mandarina,axis=-1)] = 4
+    label_seg[np.all(label == manglar_mua,axis=-1)] = 43
+    label_seg[np.all(label == manglar_poa,axis=-1)] = 44
+    #label_seg[np.all(np.isclose(label, mango, atol=1e+6), axis=-1)] = 29  # Assign label 29 to pixels that match mango
+    #label_seg = np.where(label_seg == unlabeled, 0, np.where(np.all(np.isclose(label, mango, atol=1e+6), axis=-1), 29, label_seg))
+    label_seg[np.all(label == mango,axis=-1)] = 45
+    label_seg[np.all(label == mani,axis=-1)] = 46
+    label_seg[np.all(label == matorral_hmea,axis=-1)] = 47
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 48
+    label_seg[np.all(label == matorral_hpoa,axis=-1)] = 49
+    label_seg[np.all(label == matorral_smea,axis=-1)] = 50
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 51
+    label_seg[np.all(label == matorral_spoa,axis=-1)] = 52
+    label_seg[np.all(label == melina,axis=-1)] = 53
+    label_seg[np.all(label == mina,axis=-1)] = 54
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 55
+    label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 56
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 57
+    label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 58
+    label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 59
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 60
+    #label_seg[np.all(label == pachaco,axis=-1)] = 66
+    label_seg[np.all(label == palma_aceitera,axis=-1)] = 61
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 62
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 63
+    label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 64
+    label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 65
+    label_seg[np.all(label == piladora,axis=-1)] = 66
+    label_seg[np.all(label == pimiento,axis=-1)] = 67
+    label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 68
+    label_seg[np.all(label == pitahaya,axis=-1)] = 69
+    label_seg[np.all(label == planta_compostaje,axis=-1)] = 70
+    label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 71
+    label_seg[np.all(label == platano,axis=-1)] = 72
+    label_seg[np.all(label == red_viaria,axis=-1)] = 73
+    label_seg[np.all(label == relleno_sanitario,axis=-1)] = 74
+    label_seg[np.all(label == rio_doble,axis=-1)] = 75
+    label_seg[np.all(label == saman,axis=-1)] = 76
+    #label_seg[np.all(label == silo,axis=-1)] = 82
+    label_seg[np.all(label == tamarindo,axis=-1)] = 77
+    label_seg[np.all(label == teca,axis=-1)] = 78
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 79
+    label_seg[np.all(label == urbano,axis=-1)] = 80
+    label_seg[np.all(label == uva,axis=-1)] = 81
+    label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 82
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 83
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] =  84
+    label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 85
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 86
+    label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 87
+    label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 88
+    label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 89
+    label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 90
+    label_seg[np.all(label == vertedero_basura,axis=-1)] = 91
+
+
+
+
+######PRUEBA: BELLAVISTA, MARCABELI, LOMA DE SARGENTILLO ####
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+albarrada = np.array([74, 159, 198])
+area_inundacion = np.array([238, 227, 141])
+#area_pro_erosion = np.array([111, 169, 145])
+area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+balsa = np.array([158, 95, 83])
+#bambu = np.array([93, 89, 167])
+banano = np.array([234, 197, 139])
+banco_arena = np.array([197, 194, 88])
+#barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+#bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+#camaronera = np.array([99, 205, 127])
+#campamento_empresarial = np.array([144, 139, 233])
+cana_azucar_artesanal = np.array([181, 243, 91])
+#cana_azucar_industrial = np.array([102, 110, 161])
+cantera = np.array([61, 136, 81])
+#casa_hacienda = np.array([233, 150, 182])
+cementerio = np.array([178, 109, 183])
+#centro_acopio = np.array([169, 124, 227]) 
+centro_poblado = np.array([129, 96, 87])
+#complejo_aeroportuario = np.array([208, 154, 248])
+#complejo_comercial = np.array([232, 108, 136])
+#complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+#complejo_militar = np.array([115, 150, 181])
+complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+#complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+granja_avicola = np.array([89, 248, 172])
+granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+#lago_laguna = np.array([93, 89, 167])
+limon = np.array([160, 67, 178])
+#maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+#mandarina = np.array([151, 226, 241])
+#manglar_mua = np.array([231, 249, 153])
+#manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+mani = np.array([81, 185, 168])
+matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+matorral_hpoa = np.array([194, 68, 115])
+matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+#matorral_spoa = np.array([244, 117, 115])
+melina = np.array([236, 126, 185])
+#mina = np.array([129, 70, 79])
+miscelaneo_cereales = np.array([140, 216, 121])
+miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+#miscelaneo_forestal = np.array([147, 79, 131]) 
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+#pachaco = np.array([235, 156, 220]) 
+#palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+#pasto_con_frutales = np.array([197, 115, 231])
+#pasto_con_maiz = np.array([140, 71, 49])
+#piladora = np.array([193, 102, 121]) 
+pimiento = np.array([144, 182, 118])
+#piscina_oxidacion = np.array([163, 189, 99])
+#pitahaya = np.array([151, 128, 192])
+planta_compostaje = np.array([107, 128, 76])
+#planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+red_viaria = np.array([158, 54, 67])
+relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+#tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+#tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+#uva = np.array([238, 218, 97])
+#vegetación_arbustiva = np.array([129, 166, 251])
+#vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+#vegetacion_herbacea_humedal_mua = np.array([148, 187, 70]) 
+vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+#vegetacion_herbacea_smea = np.array([170, 130, 98])
+vegetacion_herbacea_smua = np.array([87, 115, 203])
+#vegetacion_herbacea_spoa = np.array([184, 139, 63])
+#vertedero_basura = np.array([86, 98, 222])
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == albarrada,axis=-1)] = 1
+    label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    #label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 3
+    label_seg[np.all(label == arroz,axis=-1)] = 4
+    label_seg[np.all(label == balsa,axis=-1)] = 5
+    #label_seg[np.all(label == bambu,axis=-1)] = 6
+    label_seg[np.all(label == banano,axis=-1)] = 6
+    label_seg[np.all(label == banco_arena,axis=-1)] = 7
+    #label_seg[np.all(label == barbecho,axis=-1)] = 6
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 8
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 9
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 10
+    #label_seg[np.all(label == bosque_nativo,axis=-1)] = 13
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 11
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 12
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 13
+    label_seg[np.all(label == cacao,axis=-1)] = 14
+    label_seg[np.all(label == cacao_cafe,axis=-1)] = 15
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 16
+    label_seg[np.all(label == cafe,axis=-1)] = 17
+    #label_seg[np.all(label == camaronera,axis=-1)] = 21
+    #label_seg[np.all(label == campamento_empresarial,axis=-1)] = 22
+    label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 18
+    #label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 24
+    label_seg[np.all(label == cantera,axis=-1)] = 19
+    #label_seg[np.all(label == casa_hacienda,axis=-1)] = 26
+    label_seg[np.all(label == cementerio,axis=-1)] = 20
+    #label_seg[np.all(label == centro_acopio,axis=-1)] = 21 
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 21
+    #label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 30
+    #label_seg[np.all(label == complejo_comercial,axis=-1)] = 31
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 20
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 22
+    #label_seg[np.all(label == complejo_militar,axis=-1)] = 34
+    label_seg[np.all(label == complejo_recreacional,axis=-1)] = 23
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 36
+    #label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 37
+    #label_seg[np.all(label == frejol,axis=-1)] = 22
+    label_seg[np.all(label == granja_avicola,axis=-1)] = 24
+    label_seg[np.all(label == granja_porcina,axis=-1)] = 25
+    label_seg[np.all(label == guadua,axis=-1)] = 26
+    #label_seg[np.all(label == lago_laguna,axis=-1)] = 28
+    label_seg[np.all(label == limon,axis=-1)] = 27
+    #label_seg[np.all(label == maiz_frejol,axis=-1)] = 27
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 28
+    #label_seg[np.all(label == mandarina,axis=-1)] = 31
+    #label_seg[np.all(label == manglar_mua,axis=-1)] = 47
+    #label_seg[np.all(label == manglar_poa,axis=-1)] = 48
+    #label_seg[np.all(np.isclose(label, mango, atol=1e+6), axis=-1)] = 29  # Assign label 29 to pixels that match mango
+    #label_seg = np.where(label_seg == unlabeled, 0, np.where(np.all(np.isclose(label, mango, atol=1e+6), axis=-1), 29, label_seg))
+    label_seg[np.all(label == mango,axis=-1)] = 29
+    label_seg[np.all(label == mani,axis=-1)] = 30
+    label_seg[np.all(label == matorral_hmea,axis=-1)] = 31
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 32
+    label_seg[np.all(label == matorral_hpoa,axis=-1)] = 33
+    label_seg[np.all(label == matorral_smea,axis=-1)] = 34
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 35
+    #label_seg[np.all(label == matorral_spoa,axis=-1)] = 35
+    label_seg[np.all(label == melina,axis=-1)] = 36
+    #label_seg[np.all(label == mina,axis=-1)] = 58
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 37
+    label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 38
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 39
+    label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 40
+    #label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 44
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 41
+    #label_seg[np.all(label == pachaco,axis=-1)] = 46
+    #label_seg[np.all(label == palma_aceitera,axis=-1)] = 41
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 42
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 43
+    #label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 44
+    #label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 45
+    #label_seg[np.all(label == piladora,axis=-1)] = 49
+    label_seg[np.all(label == pimiento,axis=-1)] = 44
+    #label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 73
+    #label_seg[np.all(label == pitahaya,axis=-1)] = 48
+    label_seg[np.all(label == planta_compostaje,axis=-1)] = 45
+    #label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 49
+    label_seg[np.all(label == platano,axis=-1)] = 46
+    label_seg[np.all(label == red_viaria,axis=-1)] = 47
+    label_seg[np.all(label == relleno_sanitario,axis=-1)] = 48
+    label_seg[np.all(label == rio_doble,axis=-1)] = 49
+    label_seg[np.all(label == saman,axis=-1)] = 50
+    #label_seg[np.all(label == silo,axis=-1)] = 82
+    #label_seg[np.all(label == tamarindo,axis=-1)] = 54
+    label_seg[np.all(label == teca,axis=-1)] = 51
+    #label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 58
+    label_seg[np.all(label == urbano,axis=-1)] = 52
+    #label_seg[np.all(label == uva,axis=-1)] = 58
+    #label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 59
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 6
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 60 
+    label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 53
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 54
+    label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 55
+    #label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 64
+    label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 56
+    #label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 96
+    #label_seg[np.all(label == vertedero_basura,axis=-1)] = 97
+
+######PRUEBA 4: BELLAVISTA, LOMA DE SARGENTILLO ####
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+albarrada = np.array([74, 159, 198])
+area_inundacion = np.array([238, 227, 141])
+#area_pro_erosion = np.array([111, 169, 145])
+#area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+#balsa = np.array([158, 95, 83])
+bambu = np.array([93, 89, 167])
+banano = np.array([234, 197, 139])
+banco_arena = np.array([93, 89, 167])
+#barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+#bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+#camaronera = np.array([99, 205, 127])
+#campamento_empresarial = np.array([144, 139, 233])
+#cana_azucar_artesanal = np.array([181, 243, 91])
+#cana_azucar_industrial = np.array([102, 110, 161])
+#cantera = np.array([61, 136, 81])
+#casa_hacienda = np.array([233, 150, 182])
+cementerio = np.array([178, 109, 183])
+centro_acopio = np.array([169, 124, 227])
+centro_poblado = np.array([129, 96, 87])
+#complejo_aeroportuario = np.array([208, 154, 248])
+#complejo_comercial = np.array([232, 108, 136])
+#complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+#complejo_militar = np.array([115, 150, 181])
+#complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+#complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+granja_avicola = np.array([89, 248, 172])
+#granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+lago_laguna = np.array([93, 89, 167])
+limon = np.array([160, 67, 178])
+#maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+mandarina = np.array([151, 226, 241])
+#manglar_mua = np.array([231, 249, 153])
+#manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+#mani = np.array([81, 185, 168])
+#matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+#matorral_hpoa = np.array([194, 68, 115])
+matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+#matorral_spoa = np.array([244, 117, 115])
+melina = np.array([236, 126, 185])
+#mina = np.array([129, 70, 79])
+miscelaneo_cereales = np.array([140, 216, 121])
+#miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+miscelaneo_forestal = np.array([147, 79, 131])
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+#pachaco = np.array([235, 156, 220])
+#palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+#pasto_con_frutales = np.array([197, 115, 231])
+#pasto_con_maiz = np.array([140, 71, 49])
+piladora = np.array([193, 102, 121])
+pimiento = np.array([144, 182, 118])
+#piscina_oxidacion = np.array([163, 189, 99])
+#pitahaya = np.array([151, 128, 192])
+#planta_compostaje = np.array([107, 128, 76])
+#planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+red_viaria = np.array([158, 54, 67])
+#relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+#tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+#uva = np.array([238, 218, 97])
+#vegetación_arbustiva = np.array([129, 166, 251])
+#vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+vegetacion_herbacea_humedal_mua = np.array([148, 187, 70])
+#vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+#vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+#vegetacion_herbacea_smea = np.array([170, 130, 98])
+vegetacion_herbacea_smua = np.array([87, 115, 203])
+#vegetacion_herbacea_spoa = np.array([184, 139, 63])
+#vertedero_basura = np.array([86, 98, 222])
+
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == albarrada,axis=-1)] = 1
+    label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    #label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    #label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 4
+    label_seg[np.all(label == arroz,axis=-1)] = 3
+    #label_seg[np.all(label == balsa,axis=-1)] = 6
+    label_seg[np.all(label == bambu,axis=-1)] = 4
+    label_seg[np.all(label == banano,axis=-1)] = 5
+    label_seg[np.all(label == banco_arena,axis=-1)] = 6
+    #label_seg[np.all(label == barbecho,axis=-1)] = 10
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 7
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 8
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 9
+    #label_seg[np.all(label == bosque_nativo,axis=-1)] = 14
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 10
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 11
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 12
+    label_seg[np.all(label == cacao,axis=-1)] = 13
+    label_seg[np.all(label == cacao_cafe,axis=-1)] = 14
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 15
+    label_seg[np.all(label == cafe,axis=-1)] = 16
+    #label_seg[np.all(label == camaronera,axis=-1)] = 22
+    #label_seg[np.all(label == campamento_empresarial,axis=-1)] = 23
+    #label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 24
+    #label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 25
+    #label_seg[np.all(label == cantera,axis=-1)] = 26
+    #label_seg[np.all(label == casa_hacienda,axis=-1)] = 27
+    label_seg[np.all(label == cementerio,axis=-1)] = 17
+    label_seg[np.all(label == centro_acopio,axis=-1)] = 18
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 19
+    #label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 31
+    #label_seg[np.all(label == complejo_comercial,axis=-1)] = 32
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 33
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 20
+    #label_seg[np.all(label == complejo_militar,axis=-1)] = 35
+    #label_seg[np.all(label == complejo_recreacional,axis=-1)] = 36
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 37
+    #label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 38
+    #label_seg[np.all(label == frejol,axis=-1)] = 39
+    label_seg[np.all(label == granja_avicola,axis=-1)] = 21
+    #label_seg[np.all(label == granja_porcina,axis=-1)] = 41
+    label_seg[np.all(label == guadua,axis=-1)] = 22
+    label_seg[np.all(label == lago_laguna,axis=-1)] = 23
+    label_seg[np.all(label == limon,axis=-1)] = 24
+    #label_seg[np.all(label == maiz_frejol,axis=-1)] = 45
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 25
+    label_seg[np.all(label == mandarina,axis=-1)] = 26
+    #label_seg[np.all(label == manglar_mua,axis=-1)] = 48
+    #label_seg[np.all(label == manglar_poa,axis=-1)] = 49
+    label_seg[np.all(label == mango,axis=-1)] = 27
+    #label_seg[np.all(label == mani,axis=-1)] = 51
+    #label_seg[np.all(label == matorral_hmea,axis=-1)] = 52
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 28
+    #label_seg[np.all(label == matorral_hpoa,axis=-1)] = 54
+    label_seg[np.all(label == matorral_smea,axis=-1)] = 29
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 30
+    #label_seg[np.all(label == matorral_spoa,axis=-1)] = 31
+    label_seg[np.all(label == melina,axis=-1)] = 31
+    #label_seg[np.all(label == mina,axis=-1)] = 59
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 32
+    #label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 61
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 33
+    label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 34
+    label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 35
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 36
+    #label_seg[np.all(label == pachaco,axis=-1)] = 66
+    #label_seg[np.all(label == palma_aceitera,axis=-1)] = 67
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 37
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 38
+    #label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 70
+    #label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 71
+    label_seg[np.all(label == piladora,axis=-1)] = 39
+    label_seg[np.all(label == pimiento,axis=-1)] = 40
+    #label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 74
+    #label_seg[np.all(label == pitahaya,axis=-1)] = 75
+    #label_seg[np.all(label == planta_compostaje,axis=-1)] = 76
+    #label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 77
+    label_seg[np.all(label == platano,axis=-1)] = 41
+    label_seg[np.all(label == red_viaria,axis=-1)] = 42
+    #label_seg[np.all(label == relleno_sanitario,axis=-1)] = 80
+    label_seg[np.all(label == rio_doble,axis=-1)] = 43
+    label_seg[np.all(label == saman,axis=-1)] = 44
+    #label_seg[np.all(label == silo,axis=-1)] = 83
+    #label_seg[np.all(label == tamarindo,axis=-1)] = 84
+    label_seg[np.all(label == teca,axis=-1)] = 45
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 46
+    label_seg[np.all(label == urbano,axis=-1)] = 47
+    #label_seg[np.all(label == uva,axis=-1)] = 88
+    #label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 89
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 90
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 48
+    #label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 92
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 49
+    #label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 94
+    #label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 95
+    label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 50
+    #label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 97
+    #label_seg[np.all(label == vertedero_basura,axis=-1)] = 98
+
+#####PRUEBA 4: BELLAVISTA ####
+############### LABELING DEFINITION WITH RGB VALUES #############
+unlabeled = np.array([0,0,0])
+#albarrada = np.array([74, 159, 198])
+#area_inundacion = np.array([238, 227, 141])
+#area_pro_erosion = np.array([111, 169, 145])
+#area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+#balsa = np.array([158, 95, 83])
+#bambu = np.array([93, 89, 167])
+banano = np.array([234, 197, 139])
+#banco_arena = np.array([93, 89, 167])
+#barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+#bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+#camaronera = np.array([99, 205, 127])
+#campamento_empresarial = np.array([144, 139, 233])
+#cana_azucar_artesanal = np.array([181, 243, 91])
+#cana_azucar_industrial = np.array([102, 110, 161])
+#cantera = np.array([61, 136, 81])
+#casa_hacienda = np.array([233, 150, 182])
+#cementerio = np.array([178, 109, 183])
+#centro_acopio = np.array([169, 124, 227])
+centro_poblado = np.array([129, 96, 87])
+#complejo_aeroportuario = np.array([208, 154, 248])
+#complejo_comercial = np.array([232, 108, 136])
+#complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+#complejo_militar = np.array([115, 150, 181])
+#complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+#complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+#granja_avicola = np.array([89, 248, 172])
+#granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+#lago_laguna = np.array([93, 89, 167])
+limon = np.array([160, 67, 178])
+#maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+mandarina = np.array([151, 226, 241])
+#manglar_mua = np.array([231, 249, 153])
+#manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+#mani = np.array([81, 185, 168])
+#matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+#matorral_hpoa = np.array([194, 68, 115])
+#matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+#matorral_spoa = np.array([244, 117, 115])
+melina = np.array([236, 126, 185])
+#mina = np.array([129, 70, 79])
+#miscelaneo_cereales = np.array([140, 216, 121])
+#miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+#miscelaneo_forestal = np.array([147, 79, 131])
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+#pachaco = np.array([235, 156, 220])
+#palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+#pasto_con_frutales = np.array([197, 115, 231])
+#pasto_con_maiz = np.array([140, 71, 49])
+#piladora = np.array([193, 102, 121])
+pimiento = np.array([144, 182, 118])
+#piscina_oxidacion = np.array([163, 189, 99])
+#pitahaya = np.array([151, 128, 192])
+#planta_compostaje = np.array([107, 128, 76])
+#planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+#red_viaria = np.array([158, 54, 67])
+#relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+#saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+#tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+#uva = np.array([238, 218, 97])
+#vegetación_arbustiva = np.array([129, 166, 251])
+#vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+#vegetacion_herbacea_humedal_mua = np.array([148, 187, 70])
+#vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+#vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+#vegetacion_herbacea_smea = np.array([170, 130, 98])
+#vegetacion_herbacea_smua = np.array([87, 115, 203])
+#vegetacion_herbacea_spoa = np.array([184, 139, 63])
+#vertedero_basura = np.array([86, 98, 222])
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    #label_seg[np.all(label == albarrada,axis=-1)] = 1
+    #label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    #label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    #label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 4
+    label_seg[np.all(label == arroz,axis=-1)] = 1
+    #label_seg[np.all(label == balsa,axis=-1)] = 6
+    #label_seg[np.all(label == bambu,axis=-1)] = 4
+    label_seg[np.all(label == banano,axis=-1)] = 2
+    #label_seg[np.all(label == banco_arena,axis=-1)] = 6
+    #label_seg[np.all(label == barbecho,axis=-1)] = 10
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 3
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 4
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 5
+    #label_seg[np.all(label == bosque_nativo,axis=-1)] = 14
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 6
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 7
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 8
+    label_seg[np.all(label == cacao,axis=-1)] = 9
+    label_seg[np.all(label == cacao_cafe,axis=-1)] = 10
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 11
+    label_seg[np.all(label == cafe,axis=-1)] = 12
+    #label_seg[np.all(label == camaronera,axis=-1)] = 22
+    #label_seg[np.all(label == campamento_empresarial,axis=-1)] = 23
+    #label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 24
+    #label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 25
+    #label_seg[np.all(label == cantera,axis=-1)] = 26
+    #label_seg[np.all(label == casa_hacienda,axis=-1)] = 27
+    #label_seg[np.all(label == cementerio,axis=-1)] = 17
+    #label_seg[np.all(label == centro_acopio,axis=-1)] = 18
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 13
+    #label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 31
+    #label_seg[np.all(label == complejo_comercial,axis=-1)] = 32
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 33
+    #label_seg[np.all(label == complejo_industrial,axis=-1)] = 20
+    #label_seg[np.all(label == complejo_militar,axis=-1)] = 35
+    #label_seg[np.all(label == complejo_recreacional,axis=-1)] = 36
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 37
+    #label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 38
+    #label_seg[np.all(label == frejol,axis=-1)] = 39
+    #label_seg[np.all(label == granja_avicola,axis=-1)] = 21
+    #label_seg[np.all(label == granja_porcina,axis=-1)] = 41
+    label_seg[np.all(label == guadua,axis=-1)] = 14
+    #label_seg[np.all(label == lago_laguna,axis=-1)] = 23
+    label_seg[np.all(label == limon,axis=-1)] = 15
+    #label_seg[np.all(label == maiz_frejol,axis=-1)] = 45
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 16
+    label_seg[np.all(label == mandarina,axis=-1)] = 17
+    #label_seg[np.all(label == manglar_mua,axis=-1)] = 48
+    #label_seg[np.all(label == manglar_poa,axis=-1)] = 49
+    label_seg[np.all(label == mango,axis=-1)] = 18
+    #label_seg[np.all(label == mani,axis=-1)] = 51
+    #label_seg[np.all(label == matorral_hmea,axis=-1)] = 52
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 19
+    #label_seg[np.all(label == matorral_hpoa,axis=-1)] = 54
+    #label_seg[np.all(label == matorral_smea,axis=-1)] = 29
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 20
+    #label_seg[np.all(label == matorral_spoa,axis=-1)] = 31
+    label_seg[np.all(label == melina,axis=-1)] = 21
+    #label_seg[np.all(label == mina,axis=-1)] = 59
+    #label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 32
+    #label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 61
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 22
+    #label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 34
+    #label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 35
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 23
+    #label_seg[np.all(label == pachaco,axis=-1)] = 66
+    #label_seg[np.all(label == palma_aceitera,axis=-1)] = 67
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 24
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 25
+    #label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 70
+    #label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 71
+    #label_seg[np.all(label == piladora,axis=-1)] = 39
+    label_seg[np.all(label == pimiento,axis=-1)] = 26
+    #label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 74
+    #label_seg[np.all(label == pitahaya,axis=-1)] = 75
+    #label_seg[np.all(label == planta_compostaje,axis=-1)] = 76
+    #label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 77
+    label_seg[np.all(label == platano,axis=-1)] = 27
+    #label_seg[np.all(label == red_viaria,axis=-1)] = 42
+    #label_seg[np.all(label == relleno_sanitario,axis=-1)] = 80
+    label_seg[np.all(label == rio_doble,axis=-1)] = 28
+    #label_seg[np.all(label == saman,axis=-1)] = 44
+    #label_seg[np.all(label == silo,axis=-1)] = 83
+    #label_seg[np.all(label == tamarindo,axis=-1)] = 84
+    label_seg[np.all(label == teca,axis=-1)] = 29
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 30
+    label_seg[np.all(label == urbano,axis=-1)] = 31
+    #label_seg[np.all(label == uva,axis=-1)] = 88
+    #label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 89
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 90
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 48
+    #label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 92
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 32
+    #label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 94
+    #label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 95
+    #label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 50
+    #label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 97
+    #label_seg[np.all(label == vertedero_basura,axis=-1)] = 98
+    
+    
+    
+    label_seg = label_seg[:,:,0]  #Just take the first channel, no need for all 3 channels
+    
+    return label_seg
+
+
+#####PRUEBA 5: LOMAS ISIDRO####
+############### LABELING DEFINITION WITH RGB VALUES #############
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+albarrada = np.array([74, 159, 198])
+area_inundacion = np.array([238, 227, 141])
+#area_pro_erosion = np.array([111, 169, 145])
+#area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+#balsa = np.array([158, 95, 83])
+#bambu = np.array([93, 89, 167])
+banano = np.array([234, 197, 139])
+#banco_arena = np.array([197, 194, 88])
+barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+#bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+#cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+#camaronera = np.array([99, 205, 127])
+#campamento_empresarial = np.array([144, 139, 233])
+#cana_azucar_artesanal = np.array([181, 243, 91])
+#cana_azucar_industrial = np.array([102, 110, 161])
+cantera = np.array([61, 136, 81])
+#casa_hacienda = np.array([233, 150, 182])
+cementerio = np.array([178, 109, 183])
+#centro_acopio = np.array([169, 124, 227])
+centro_poblado = np.array([129, 96, 87])
+#complejo_aeroportuario = np.array([208, 154, 248])
+#complejo_comercial = np.array([232, 108, 136])
+complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+#complejo_militar = np.array([115, 150, 181])
+#complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+#complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+granja_avicola = np.array([89, 248, 172])
+granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+#lago_laguna = np.array([93, 89, 167])
+#limon = np.array([160, 67, 178])
+maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+#mandarina = np.array([151, 226, 241])
+#manglar_mua = np.array([231, 249, 153])
+#manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+#mani = np.array([81, 185, 168])
+matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+matorral_hpoa = np.array([194, 68, 115])
+matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+matorral_spoa = np.array([244, 117, 115])
+#melina = np.array([236, 126, 185])
+#mina = np.array([129, 70, 79])
+miscelaneo_cereales = np.array([140, 216, 121])
+#miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+miscelaneo_forestal = np.array([147, 79, 131])
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+#pachaco = np.array([235, 156, 220])
+palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+pasto_con_frutales = np.array([197, 115, 231])
+pasto_con_maiz = np.array([140, 71, 49])
+#piladora = np.array([193, 102, 121])
+pimiento = np.array([144, 182, 118])
+#piscina_oxidacion = np.array([163, 189, 99])
+pitahaya = np.array([151, 128, 192])
+#planta_compostaje = np.array([107, 128, 76])
+planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+red_viaria = np.array([158, 54, 67])
+#relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+uva = np.array([238, 218, 97])
+#vegetación_arbustiva = np.array([129, 166, 251])
+vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+vegetacion_herbacea_humedal_mua = np.array([148, 187, 70])
+vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+#vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+vegetacion_herbacea_smea = np.array([170, 130, 98])
+vegetacion_herbacea_smua = np.array([87, 115, 203])
+#vegetacion_herbacea_spoa = np.array([184, 139, 63])
+#vertedero_basura = np.array([86, 98, 222])
+
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == albarrada,axis=-1)] = 1
+    label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    #label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    #label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 3
+    label_seg[np.all(label == arroz,axis=-1)] = 3
+    #label_seg[np.all(label == balsa,axis=-1)] = 5
+    #label_seg[np.all(label == bambu,axis=-1)] = 7
+    label_seg[np.all(label == banano,axis=-1)] = 4
+    #label_seg[np.all(label == banco_arena,axis=-1)] = 7
+    label_seg[np.all(label == barbecho,axis=-1)] = 5
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 6
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 7
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 8
+    #label_seg[np.all(label == bosque_nativo,axis=-1)] = 13
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 9
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 10
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 11
+    label_seg[np.all(label == cacao,axis=-1)] = 12
+    #label_seg[np.all(label == cacao_cafe,axis=-1)] = 15
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 13
+    label_seg[np.all(label == cafe,axis=-1)] = 14
+    #label_seg[np.all(label == camaronera,axis=-1)] = 21
+    #label_seg[np.all(label == campamento_empresarial,axis=-1)] = 22
+    #label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 18
+    #label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 24
+    label_seg[np.all(label == cantera,axis=-1)] = 15
+    #label_seg[np.all(label == casa_hacienda,axis=-1)] = 26
+    label_seg[np.all(label == cementerio,axis=-1)] = 16
+    #label_seg[np.all(label == centro_acopio,axis=-1)] = 18
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 17
+    #label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 30
+    #label_seg[np.all(label == complejo_comercial,axis=-1)] = 31
+    label_seg[np.all(label == complejo_educacional,axis=-1)] = 18
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 19
+    #label_seg[np.all(label == complejo_militar,axis=-1)] = 34
+    #label_seg[np.all(label == complejo_recreacional,axis=-1)] = 24
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 36
+    #label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 37
+    #label_seg[np.all(label == frejol,axis=-1)] = 22
+    label_seg[np.all(label == granja_avicola,axis=-1)] = 20
+    label_seg[np.all(label == granja_porcina,axis=-1)] = 21
+    label_seg[np.all(label == guadua,axis=-1)] = 22
+    #label_seg[np.all(label == lago_laguna,axis=-1)] = 26
+    #label_seg[np.all(label == limon,axis=-1)] = 29
+    label_seg[np.all(label == maiz_frejol,axis=-1)] = 23
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 24
+    #label_seg[np.all(label == mandarina,axis=-1)] = 31
+    #label_seg[np.all(label == manglar_mua,axis=-1)] = 47
+    #label_seg[np.all(label == manglar_poa,axis=-1)] = 48
+    label_seg[np.all(label == mango,axis=-1)] = 25
+    #label_seg[np.all(label == mani,axis=-1)] = 33
+    label_seg[np.all(label == matorral_hmea,axis=-1)] = 26
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 27
+    label_seg[np.all(label == matorral_hpoa,axis=-1)] = 28
+    label_seg[np.all(label == matorral_smea,axis=-1)] = 29
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 30
+    label_seg[np.all(label == matorral_spoa,axis=-1)] = 31
+    #label_seg[np.all(label == melina,axis=-1)] = 39
+    #label_seg[np.all(label == mina,axis=-1)] = 58
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 32
+    #label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 41
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 33
+    label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 34
+    label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 35
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 36
+    #label_seg[np.all(label == pachaco,axis=-1)] = 46
+    label_seg[np.all(label == palma_aceitera,axis=-1)] = 37
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 38
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 39
+    label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 40
+    label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 41
+    #label_seg[np.all(label == piladora,axis=-1)] = 46
+    label_seg[np.all(label == pimiento,axis=-1)] = 42
+    #label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 73
+    label_seg[np.all(label == pitahaya,axis=-1)] = 43
+    #label_seg[np.all(label == planta_compostaje,axis=-1)] = 51
+    label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 44
+    label_seg[np.all(label == platano,axis=-1)] = 45
+    label_seg[np.all(label == red_viaria,axis=-1)] = 46
+    #label_seg[np.all(label == relleno_sanitario,axis=-1)] = 54
+    label_seg[np.all(label == rio_doble,axis=-1)] = 47
+    label_seg[np.all(label == saman,axis=-1)] = 48
+    #label_seg[np.all(label == silo,axis=-1)] = 82
+    label_seg[np.all(label == tamarindo,axis=-1)] = 49
+    label_seg[np.all(label == teca,axis=-1)] = 50
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 51
+    label_seg[np.all(label == urbano,axis=-1)] = 52
+    label_seg[np.all(label == uva,axis=-1)] = 53
+    #label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 59
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 54
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 55
+    label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 56
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 57
+    #label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 63
+    label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 58
+    label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 59
+    #label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 96
+    #label_seg[np.all(label == vertedero_basura,axis=-1)] = 97
+    
+    
+    
+    label_seg = label_seg[:,:,0]  #Just take the first channel, no need for all 3 channels
+    
+    return label_seg
+
+
+labels = []
+for i in range(mask_dataset.shape[0]):
+    label = rgb_to_2D_label(mask_dataset[i]) ##Evaluate within each tile pixel with specific value
+    labels.append(label)   ##It replaces the value of a pixel to a given integer 
+
+labels = np.array(labels)   
+labels = np.expand_dims(labels, axis=3) 
+
+print("Unique labels in label dataset are: ", np.unique(labels))
+
+#####PRUEBA 6: LOMAS-MARCABELI  ####
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+albarrada = np.array([74, 159, 198])
+area_inundacion = np.array([238, 227, 141])
+#area_pro_erosion = np.array([111, 169, 145])
+area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+balsa = np.array([158, 95, 83])
+#bambu = np.array([93, 89, 167])
+#banano = np.array([234, 197, 139])
+banco_arena = np.array([197, 194, 88])
+#barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+#bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+#camaronera = np.array([99, 205, 127])
+#campamento_empresarial = np.array([144, 139, 233])
+cana_azucar_artesanal = np.array([181, 243, 91])
+#cana_azucar_industrial = np.array([102, 110, 161])
+cantera = np.array([61, 136, 81])
+#casa_hacienda = np.array([233, 150, 182])
+cementerio = np.array([178, 109, 183])
+centro_acopio = np.array([169, 124, 227])
+centro_poblado = np.array([129, 96, 87])
+#complejo_aeroportuario = np.array([208, 154, 248])
+#complejo_comercial = np.array([232, 108, 136])
+#complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+#complejo_militar = np.array([115, 150, 181])
+complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+#complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+granja_avicola = np.array([89, 248, 172])
+granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+lago_laguna = np.array([93, 89, 167])
+#limon = np.array([160, 67, 178])
+#maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+#mandarina = np.array([151, 226, 241])
+#manglar_mua = np.array([231, 249, 153])
+#manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+mani = np.array([81, 185, 168])
+matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+matorral_hpoa = np.array([194, 68, 115])
+matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+#matorral_spoa = np.array([244, 117, 115])
+#melina = np.array([236, 126, 185])
+#mina = np.array([129, 70, 79])
+miscelaneo_cereales = np.array([140, 216, 121])
+miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+miscelaneo_forestal = np.array([147, 79, 131])
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+pachaco = np.array([235, 156, 220])
+#palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+#pasto_con_frutales = np.array([197, 115, 231])
+#pasto_con_maiz = np.array([140, 71, 49])
+piladora = np.array([193, 102, 121])
+pimiento = np.array([144, 182, 118])
+#piscina_oxidacion = np.array([163, 189, 99])
+#pitahaya = np.array([151, 128, 192])
+planta_compostaje = np.array([107, 128, 76])
+#planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+red_viaria = np.array([158, 54, 67])
+relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+#tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+#tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+#uva = np.array([238, 218, 97])
+#vegetación_arbustiva = np.array([129, 166, 251])
+#vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+vegetacion_herbacea_humedal_mua = np.array([148, 187, 70])
+vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+#vegetacion_herbacea_smea = np.array([170, 130, 98])
+vegetacion_herbacea_smua = np.array([87, 115, 203])
+#vegetacion_herbacea_spoa = np.array([184, 139, 63])
+#vertedero_basura = np.array([86, 98, 222])
+
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == albarrada,axis=-1)] = 1
+    label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    #label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 3
+    label_seg[np.all(label == arroz,axis=-1)] = 4
+    label_seg[np.all(label == balsa,axis=-1)] = 5
+    #label_seg[np.all(label == bambu,axis=-1)] = 6
+    #label_seg[np.all(label == banano,axis=-1)] = 5
+    label_seg[np.all(label == banco_arena,axis=-1)] = 6
+    #label_seg[np.all(label == barbecho,axis=-1)] = 6
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 7
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 8
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 9
+    #label_seg[np.all(label == bosque_nativo,axis=-1)] = 13
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 10
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 11
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 12
+    label_seg[np.all(label == cacao,axis=-1)] = 13
+    label_seg[np.all(label == cacao_cafe,axis=-1)] = 14
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 15
+    label_seg[np.all(label == cafe,axis=-1)] = 16
+    #label_seg[np.all(label == camaronera,axis=-1)] = 21
+    #label_seg[np.all(label == campamento_empresarial,axis=-1)] = 22
+    label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 17
+    #label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 24
+    label_seg[np.all(label == cantera,axis=-1)] = 18
+    #label_seg[np.all(label == casa_hacienda,axis=-1)] = 26
+    label_seg[np.all(label == cementerio,axis=-1)] = 19
+    label_seg[np.all(label == centro_acopio,axis=-1)] = 20
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 21
+    #label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 30
+    #label_seg[np.all(label == complejo_comercial,axis=-1)] = 31
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 20
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 22
+    #label_seg[np.all(label == complejo_militar,axis=-1)] = 34
+    label_seg[np.all(label == complejo_recreacional,axis=-1)] = 23
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 36
+    #label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 37
+    #label_seg[np.all(label == frejol,axis=-1)] = 22
+    label_seg[np.all(label == granja_avicola,axis=-1)] = 24
+    label_seg[np.all(label == granja_porcina,axis=-1)] = 25
+    label_seg[np.all(label == guadua,axis=-1)] = 26
+    label_seg[np.all(label == lago_laguna,axis=-1)] = 27
+    #label_seg[np.all(label == limon,axis=-1)] = 29
+    #label_seg[np.all(label == maiz_frejol,axis=-1)] = 27
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 28
+    #label_seg[np.all(label == mandarina,axis=-1)] = 31
+    #label_seg[np.all(label == manglar_mua,axis=-1)] = 47
+    #label_seg[np.all(label == manglar_poa,axis=-1)] = 48
+    label_seg[np.all(label == mango,axis=-1)] = 29
+    label_seg[np.all(label == mani,axis=-1)] = 30
+    label_seg[np.all(label == matorral_hmea,axis=-1)] = 31
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 32
+    label_seg[np.all(label == matorral_hpoa,axis=-1)] = 33
+    label_seg[np.all(label == matorral_smea,axis=-1)] = 34
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 35
+    #label_seg[np.all(label == matorral_spoa,axis=-1)] = 35
+    #label_seg[np.all(label == melina,axis=-1)] = 39
+    #label_seg[np.all(label == mina,axis=-1)] = 58
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 36
+    label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 37
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 38
+    label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 39
+    label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 40
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 41
+    label_seg[np.all(label == pachaco,axis=-1)] = 42
+    #label_seg[np.all(label == palma_aceitera,axis=-1)] = 41
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 43
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 44
+    #label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 44
+    #label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 45
+    label_seg[np.all(label == piladora,axis=-1)] = 45
+    label_seg[np.all(label == pimiento,axis=-1)] = 46
+    #label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 73
+    #label_seg[np.all(label == pitahaya,axis=-1)] = 48
+    label_seg[np.all(label == planta_compostaje,axis=-1)] = 47
+    #label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 49
+    label_seg[np.all(label == platano,axis=-1)] = 48
+    label_seg[np.all(label == red_viaria,axis=-1)] = 49
+    label_seg[np.all(label == relleno_sanitario,axis=-1)] = 50
+    label_seg[np.all(label == rio_doble,axis=-1)] = 51
+    label_seg[np.all(label == saman,axis=-1)] = 52
+    #label_seg[np.all(label == silo,axis=-1)] = 82
+    #label_seg[np.all(label == tamarindo,axis=-1)] = 54
+    label_seg[np.all(label == teca,axis=-1)] = 53
+    #label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 56
+    label_seg[np.all(label == urbano,axis=-1)] = 54
+    #label_seg[np.all(label == uva,axis=-1)] = 58
+    #label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 59
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 6
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 55
+    label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 56
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 57
+    label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 58
+    #label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 64
+    label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 59
+    #label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 96
+    #label_seg[np.all(label == vertedero_basura,axis=-1)] = 97
+    
+    
+    
+    label_seg = label_seg[:,:,0]  #Just take the first channel, no need for all 3 channels
+    
+    return label_seg
+
+
+labels = []
+for i in range(mask_dataset.shape[0]):
+    label = rgb_to_2D_label(mask_dataset[i]) ##Evaluate within each tile pixel with specific value
+    labels.append(label)   ##It replaces the value of a pixel to a given integer 
+
+labels = np.array(labels)   
+labels = np.expand_dims(labels, axis=3) 
+
+print("Unique labels in label dataset are: ", np.unique(labels))
+
+
+#####PRUEBA 6: LOMAS-MARCABELI-DURAN  ####
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+albarrada = np.array([74, 159, 198])
+area_inundacion = np.array([238, 227, 141])
+area_pro_erosion = np.array([111, 169, 145])
+area_pro_urbanizacion = np.array([251, 155, 165])
+arroz = np.array([78, 135, 192])
+balsa = np.array([158, 95, 83])
+#bambu = np.array([93, 89, 167])
+banano = np.array([234, 197, 139])
+banco_arena = np.array([197, 194, 88])
+#barbecho = np.array([57, 130, 133])
+bosque_hmea = np.array([135, 127, 244])
+bosque_hmua = np.array([51, 141, 50])
+bosque_hpoa = np.array([67, 182, 126])
+bosque_nativo = np.array([98, 58, 153])
+bosque_smea = np.array([246, 144, 88])
+bosque_smua = np.array([129, 196, 246])
+bosque_spoa = np.array([102, 162, 171])
+cacao = np.array([60, 61, 151])
+cacao_cafe = np.array([90, 89, 244])
+cacao_platano = np.array([187, 165, 250])
+cafe = np.array([131, 54, 89])
+camaronera = np.array([99, 205, 127])
+campamento_empresarial = np.array([144, 139, 233])
+cana_azucar_artesanal = np.array([181, 243, 91])
+cana_azucar_industrial = np.array([102, 110, 161])
+cantera = np.array([61, 136, 81])
+casa_hacienda = np.array([233, 150, 182])
+cementerio = np.array([178, 109, 183])
+#centro_acopio = np.array([169, 124, 227]) 
+centro_poblado = np.array([129, 96, 87])
+complejo_aeroportuario = np.array([208, 154, 248])
+#complejo_comercial = np.array([232, 108, 136])
+#complejo_educacional = np.array([171, 155, 101])
+complejo_industrial = np.array([220, 177, 92])
+complejo_militar = np.array([115, 150, 181])
+complejo_recreacional = np.array([187, 230, 132])
+#complejo_religioso = np.array([92, 140, 63])
+complejo_termoelectrico = np.array([238, 163, 151])
+#frejol = np.array([245, 89, 149])
+granja_avicola = np.array([89, 248, 172])
+granja_porcina = np.array([204, 128, 78])
+guadua = np.array([71, 105, 129])
+#lago_laguna = np.array([93, 89, 167])
+#limon = np.array([160, 67, 178])
+#maiz_frejol = np.array([69, 193, 202])
+maiz_amarillo_duro = np.array([141, 107, 51])
+#mandarina = np.array([151, 226, 241])
+manglar_mua = np.array([231, 249, 153])
+manglar_poa = np.array([155, 133, 64])
+mango = np.array([109, 215, 99])
+mani = np.array([81, 185, 168])
+matorral_hmea = np.array([174, 108, 141])
+matorral_hmua = np.array([234, 126, 231])
+matorral_hpoa = np.array([194, 68, 115])
+matorral_smea = np.array([122, 70, 201])
+matorral_smua = np.array([167, 251, 168])
+#matorral_spoa = np.array([244, 117, 115])
+#melina = np.array([236, 126, 185])
+#mina = np.array([129, 70, 79])
+miscelaneo_cereales = np.array([140, 216, 121])
+miscelaneo_ciclo_corto = np.array([97, 181, 93])
+miscelaneo_frutales = np.array([118, 85, 141])
+miscelaneo_maiz_pasto_cultivado = np.array([244, 168, 90])
+miscelaneo_forestal = np.array([147, 79, 131]) 
+miscelaneo_indiferenciado = np.array([250, 90, 123])
+#pachaco = np.array([235, 156, 220]) 
+palma_aceitera = np.array([48, 79, 128])
+pasto_cultivado = np.array([213, 232, 105])
+pasto_con_arboles = np.array([137, 136, 49])
+#pasto_con_frutales = np.array([197, 115, 231])
+#pasto_con_maiz = np.array([140, 71, 49])
+#piladora = np.array([193, 102, 121]) 
+pimiento = np.array([144, 182, 118])
+piscina_oxidacion = np.array([163, 189, 99])
+#pitahaya = np.array([151, 128, 192])
+planta_compostaje = np.array([107, 128, 76])
+#planta_trituracion_agregados = np.array([128, 238, 232])
+platano = np.array([54, 129, 107])
+red_viaria = np.array([158, 54, 67])
+relleno_sanitario = np.array([205, 70, 71])
+rio_doble = np.array([237, 87, 237])
+saman = np.array([202, 75, 164])
+#silo = np.array([128, 198, 143])
+#tamarindo = np.array([197, 69, 189])
+teca = np.array([192, 135, 129])
+tierra_agricola_sin_cultivo = np.array([129, 229, 196])
+urbano = np.array([186, 103, 244])
+#uva = np.array([238, 218, 97])
+vegetación_arbustiva = np.array([129, 166, 251])
+#vegetacion_herbacea_humedal_mea = np.array([139, 250, 109])
+vegetacion_herbacea_humedal_mua = np.array([148, 187, 70]) 
+vegetacion_herbacea_hmea = np.array([129, 90, 185])
+vegetacion_herbacea_hmua = np.array([199, 102, 91])
+vegetacion_herbacea_hpoa = np.array([146, 51, 134])
+vegetacion_herbacea_smea = np.array([170, 130, 98])
+vegetacion_herbacea_smua = np.array([87, 115, 203])
+#vegetacion_herbacea_spoa = np.array([184, 139, 63])
+vertedero_basura = np.array([86, 98, 222])
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == albarrada,axis=-1)] = 1
+    label_seg[np.all(label == area_inundacion,axis=-1)] = 2
+    label_seg[np.all(label == area_pro_erosion,axis=-1)] = 3
+    label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 4
+    label_seg[np.all(label == arroz,axis=-1)] = 5
+    label_seg[np.all(label == balsa,axis=-1)] = 6
+    #label_seg[np.all(label == bambu,axis=-1)] = 7
+    label_seg[np.all(label == banano,axis=-1)] = 7
+    label_seg[np.all(label == banco_arena,axis=-1)] = 8
+    #label_seg[np.all(label == barbecho,axis=-1)] = 6
+    label_seg[np.all(label == bosque_hmea,axis=-1)] = 9
+    label_seg[np.all(label == bosque_hmua,axis=-1)] = 10
+    label_seg[np.all(label == bosque_hpoa,axis=-1)] = 11
+    label_seg[np.all(label == bosque_nativo,axis=-1)] = 12
+    label_seg[np.all(label == bosque_smea,axis=-1)] = 13
+    label_seg[np.all(label == bosque_smua,axis=-1)] = 14
+    label_seg[np.all(label == bosque_spoa,axis=-1)] = 15
+    label_seg[np.all(label == cacao,axis=-1)] = 16
+    label_seg[np.all(label == cacao_cafe,axis=-1)] = 17
+    label_seg[np.all(label == cacao_platano,axis=-1)] = 18
+    label_seg[np.all(label == cafe,axis=-1)] = 19
+    label_seg[np.all(label == camaronera,axis=-1)] = 20
+    label_seg[np.all(label == campamento_empresarial,axis=-1)] = 21
+    label_seg[np.all(label == cana_azucar_artesanal,axis=-1)] = 22
+    label_seg[np.all(label == cana_azucar_industrial,axis=-1)] = 23
+    label_seg[np.all(label == cantera,axis=-1)] = 24
+    label_seg[np.all(label == casa_hacienda,axis=-1)] = 25
+    label_seg[np.all(label == cementerio,axis=-1)] = 26
+    #label_seg[np.all(label == centro_acopio,axis=-1)] = 28
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 27
+    label_seg[np.all(label == complejo_aeroportuario,axis=-1)] = 28
+    #label_seg[np.all(label == complejo_comercial,axis=-1)] = 31
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 20
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 29
+    label_seg[np.all(label == complejo_militar,axis=-1)] = 30
+    label_seg[np.all(label == complejo_recreacional,axis=-1)] = 31
+    #label_seg[np.all(label == complejo_religioso,axis=-1)] = 36
+    label_seg[np.all(label == complejo_termoelectrico,axis=-1)] = 32
+    #label_seg[np.all(label == frejol,axis=-1)] = 22
+    label_seg[np.all(label == granja_avicola,axis=-1)] = 33
+    label_seg[np.all(label == granja_porcina,axis=-1)] = 34
+    label_seg[np.all(label == guadua,axis=-1)] = 35
+    #label_seg[np.all(label == lago_laguna,axis=-1)] = 38
+    #label_seg[np.all(label == limon,axis=-1)] = 27
+    #label_seg[np.all(label == maiz_frejol,axis=-1)] = 27
+    label_seg[np.all(label == maiz_amarillo_duro,axis=-1)] = 36
+    #label_seg[np.all(label == mandarina,axis=-1)] = 31
+    label_seg[np.all(label == manglar_mua,axis=-1)] = 37
+    label_seg[np.all(label == manglar_poa,axis=-1)] = 38
+    #label_seg[np.all(np.isclose(label, mango, atol=1e+6), axis=-1)] = 29  # Assign label 29 to pixels that match mango
+    #label_seg = np.where(label_seg == unlabeled, 0, np.where(np.all(np.isclose(label, mango, atol=1e+6), axis=-1), 29, label_seg))
+    label_seg[np.all(label == mango,axis=-1)] = 39
+    label_seg[np.all(label == mani,axis=-1)] = 40
+    label_seg[np.all(label == matorral_hmea,axis=-1)] = 41
+    label_seg[np.all(label == matorral_hmua,axis=-1)] = 42
+    label_seg[np.all(label == matorral_hpoa,axis=-1)] = 43
+    label_seg[np.all(label == matorral_smea,axis=-1)] = 44
+    label_seg[np.all(label == matorral_smua,axis=-1)] = 45
+    #label_seg[np.all(label == matorral_spoa,axis=-1)] = 35
+    #label_seg[np.all(label == melina,axis=-1)] = 36
+    #label_seg[np.all(label == mina,axis=-1)] = 58
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 46
+    label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 47
+    label_seg[np.all(label == miscelaneo_frutales,axis=-1)] = 48
+    label_seg[np.all(label == miscelaneo_maiz_pasto_cultivado,axis=-1)] = 49
+    label_seg[np.all(label == miscelaneo_forestal,axis=-1)] = 50
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 51
+    #label_seg[np.all(label == pachaco,axis=-1)] = 5
+    label_seg[np.all(label == palma_aceitera,axis=-1)] = 52
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 53
+    label_seg[np.all(label == pasto_con_arboles,axis=-1)] = 54
+    #label_seg[np.all(label == pasto_con_frutales,axis=-1)] = 44
+    #label_seg[np.all(label == pasto_con_maiz,axis=-1)] = 45
+    #label_seg[np.all(label == piladora,axis=-1)] = 59
+    label_seg[np.all(label == pimiento,axis=-1)] = 55
+    label_seg[np.all(label == piscina_oxidacion,axis=-1)] = 56
+    #label_seg[np.all(label == pitahaya,axis=-1)] = 48
+    label_seg[np.all(label == planta_compostaje,axis=-1)] = 57
+    #label_seg[np.all(label == planta_trituracion_agregados,axis=-1)] = 49
+    label_seg[np.all(label == platano,axis=-1)] = 58
+    label_seg[np.all(label == red_viaria,axis=-1)] = 59
+    label_seg[np.all(label == relleno_sanitario,axis=-1)] = 60
+    label_seg[np.all(label == rio_doble,axis=-1)] = 61
+    label_seg[np.all(label == saman,axis=-1)] = 62
+    #label_seg[np.all(label == silo,axis=-1)] = 82
+    #label_seg[np.all(label == tamarindo,axis=-1)] = 54
+    label_seg[np.all(label == teca,axis=-1)] = 63
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 64
+    label_seg[np.all(label == urbano,axis=-1)] = 65
+    #label_seg[np.all(label == uva,axis=-1)] = 58
+    label_seg[np.all(label == vegetación_arbustiva,axis=-1)] = 66
+    #label_seg[np.all(label == vegetacion_herbacea_humedal_mea,axis=-1)] = 6
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 67
+    label_seg[np.all(label == vegetacion_herbacea_hmea,axis=-1)] = 68
+    label_seg[np.all(label == vegetacion_herbacea_hmua,axis=-1)] = 69
+    label_seg[np.all(label == vegetacion_herbacea_hpoa,axis=-1)] = 70
+    label_seg[np.all(label == vegetacion_herbacea_smea,axis=-1)] = 71
+    label_seg[np.all(label == vegetacion_herbacea_smua,axis=-1)] = 72
+    #label_seg[np.all(label == vegetacion_herbacea_spoa,axis=-1)] = 96
+    label_seg[np.all(label == vertedero_basura,axis=-1)] = 73
+
+
+

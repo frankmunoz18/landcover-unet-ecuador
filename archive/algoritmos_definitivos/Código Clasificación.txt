@@ -1,0 +1,168 @@
+def label(gridcode):
+    if gridcode == 0:
+        return 'unlabeled'
+    elif gridcode == 1:
+        return 'arroz'
+    elif gridcode == 2:
+        return 'Banano'
+    elif gridcode == 3:
+        return 'Bosque Humedo Muy Alterado'
+    elif gridcode == 10:
+        return 'Cacao Cafe'
+    elif gridcode == 13:
+        return 'Centro Poblado'
+    elif gridcode == 19:
+        return 'Matorral Humedo Muy Alterado'
+    elif gridcode == 20:
+        return 'Matorral Seco Muy Alterado'
+    elif gridcode == 23:
+        return 'Miscelaneo Indiferenciado'
+    elif gridcode == 24:
+        return 'Pasto Cultivado'
+    elif gridcode == 25:
+        return 'Pasto con Arboles'
+    elif gridcode == 27:
+        return 'Unlabeled'
+    elif gridcode == 28:
+        return 'Rio Doble'
+    elif gridcode == 30:
+        return 'Tierra Agricola Sin Cultivo'
+    elif gridcode == 32:
+        return 'Vegetación Herbacea Humeda Muy Alterada'
+    else:
+        return 'Otro Valor'
+
+############### FUNCIÓN ASIGNACIÓN DATASET COLTA (66 CLASSES)  ############### 
+def label(gridcode):
+    if gridcode == 0:
+        return 'unlabeled'
+    elif gridcode == 1:
+        return 'acelga'
+    elif gridcode == 2:
+        return 'Albarrada Reservorio'
+    elif gridcode == 3:
+        return 'Alcachofa'
+    elif gridcode == 4:
+        return 'Alfalfa'
+    elif gridcode == 5:
+        return 'Alfalfa_maiz'
+    elif gridcode == 6:
+        return 'Area proceso Erosion'
+    elif gridcode == 7:
+        return 'Area proceso Urbanización'
+    elif gridcode == 8:
+        return 'Area Erosionada'
+    elif gridcode == 9:
+        return 'Arveja'
+    elif gridcode == 10:
+        return 'Avena Forrajera'
+    elif gridcode == 11:
+        return 'Banco arena'
+    elif gridcode == 12:
+        return 'Bosque humedo mediana mente alterado'
+    elif gridcode == 13:
+        return 'Bosque humedo muy alterado'
+    elif gridcode == 14:
+        return 'Bosque humedo poco alterado'
+    elif gridcode == 15:
+        return 'Brocoli'
+    elif gridcode == 16:
+        return 'Cantera'
+    elif gridcode == 17:
+        return 'Cebada'
+    elif gridcode == 18:
+        return 'Cebolla Blanca'
+    elif gridcode == 19:
+        return 'Cebolla Colorada'
+    elif gridcode == 20:
+        return 'Cementerio'
+    elif gridcode == 21:
+        return 'Centeno'
+    elif gridcode == 22:
+        return 'Centro Poblado'
+    elif gridcode == 23:
+        return 'Chocho'
+    elif gridcode == 24:
+        return 'Cilantro'
+    elif gridcode == 25:
+        return 'Col'
+    elif gridcode == 26:
+        return 'Coliflor'
+    elif gridcode == 27:
+        return 'Complejo Industrial'
+    elif gridcode == 28:
+        return 'Complejo Recreacional'
+    elif gridcode == 29:
+        return 'Eucalipto'
+    elif gridcode == 30:
+        return 'Haba'
+    elif gridcode == 31:
+        return 'Lago laguna'
+    elif gridcode == 32:
+        return 'Lechuga'
+    elif gridcode == 33:
+        return 'Maiz'
+    elif gridcode == 34:
+        return 'Maiz Frejol'
+    elif gridcode == 35:
+        return 'Manzanilla'
+    elif gridcode == 36:
+        return 'Matorral Humedo Mediana mente alterado'
+    elif gridcode == 37:
+        return 'Matorral Humedo muy alterado'
+    elif gridcode == 38:
+        return 'Matorral Humedo poco alterado'
+    elif gridcode == 39:
+        return 'Melloco'
+    elif gridcode == 40:
+        return 'Miscelaneo Cereales'
+    elif gridcode == 41:
+        return 'Miscelaneo ciclo Corto'
+    elif gridcode == 42:
+        return 'Miscelaneo Hortaliza'
+    elif gridcode == 43:
+        return 'Miscelaneo Indiferenciado'
+    elif gridcode == 44:
+        return 'Nabo'
+    elif gridcode == 45:
+        return 'Oca'
+    elif gridcode == 46:
+        return 'Papa'
+    elif gridcode == 47:
+        return 'Papa Haba'
+    elif gridcode == 48:
+        return 'Paramo Herbaceo medianamente alterado'
+    elif gridcode == 49:
+        return 'Paramo Herbaceo muy alterado'
+    elif gridcode == 50:
+        return 'Paramo Herbaceo poco alterado'
+    elif gridcode == 51:
+        return 'Pasto Cultivado'
+    elif gridcode == 52:
+        return 'Pasto Cultivado Arboles'
+    elif gridcode == 53:
+        return 'Perejil'
+    elif gridcode == 54:
+        return 'Pino'
+    elif gridcode == 55:
+        return 'Quinua'
+    elif gridcode == 56:
+        return 'Red Viaria'
+    elif gridcode == 57:
+        return 'Remolacha'
+    elif gridcode == 58:
+        return 'Rio Doble'
+    elif gridcode == 59:
+        return 'Tierra agricola sin cultivo'
+    elif gridcode == 60:
+        return 'Tomate rinon'
+    elif gridcode == 61:
+        return 'Urbano'
+    elif gridcode == 62:
+        return 'Vegetacion herbacea humedal muy Alterada'
+    elif gridcode == 63:
+        return 'vegetacion herbacea humeda muy Alterada'
+    elif gridcode == 64:
+        return 'vertedero_basura'
+    elif gridcode == 65:
+        return 'zanahoria_amarilla'

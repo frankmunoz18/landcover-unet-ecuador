@@ -1,0 +1,383 @@
+############### COLTA COLOR NATURAL RESSO 4.7 ###############
+
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+acelga = np.array([189,190,190])
+#afloramiento_rocoso = np.array([205, 176, 167])
+#albarrada_reservorio = np.array([218,162,145])
+alcachofa = np.array([228,147,123])
+alfalfa = np.array([236,132,102])
+alfalfa_maiz = np.array([243,114,80])
+area_pro_erosion = np.array([249,95,56])
+area_pro_urbanizacion = np.array([253,68,38])
+area_erosionada = np.array([255,47,24])
+arveja = np.array([254,72,26])
+avena_forrajera = np.array([254,94,27])
+banco_arena = np.array([255,113,27])
+bosque_humedo_mea = np.array([253,129,20])
+bosque_humedo_mua = np.array([255,144,13])
+bosque_humedo_poa = np.array([252,159,17])
+brocoli = np.array([252,172,26])
+cantera = np.array([250,185,33])
+cebada = np.array([250,194,35])
+cebolla_blanca = np.array([249,204,33])
+cebolla_colorada = np.array([249,213,28])
+cementerio = np.array([248,222,25])
+centeno = np.array([247,231,30])
+centro_poblado = np.array([245,240,38])
+chocho = np.array([244,249,42])
+cilantro = np.array([235,253,41])
+col = np.array([213,254,41])
+coliflor = np.array([189,254,41])
+#complejo_educacional = np.array([163,254,40])
+complejo_industrial = np.array([133,254,39])
+complejo_recreacional = np.array([92,254,38])
+eucalipto = np.array([26,254,37])
+#frejol = np.array([0,252,34])
+haba = np.array([0,252,34])
+lago_laguna = np.array([17,254,37])
+lechuga = np.array([86,254,37])
+maiz = np.array([129,254,39])
+maiz_frejol = np.array([160,254,40])
+manzanilla = np.array([186,254,41])
+matorral_humedo_mea = np.array([210,254,41])
+matorral_humedo_mua = np.array([233,253,41])
+matorral_humedo_poa = np.array([24,247,254])
+melloco = np.array([20,238,254])
+miscelaneo_cereales = np.array([39,228,254])
+miscelaneo_ciclo_corto = np.array([35,219,254])
+miscelaneo_hortaliza = np.array([40,210,253])
+miscelaneo_indiferenciado = np.array([42,200,253])
+nabo = np.array([50,191,253])
+oca = np.array([46,182,253])
+papa = np.array([67,168,254])
+papa_haba = np.array([83,151,253])
+paramo_herbaceo_mea = np.array([87,133,253])
+paramo_herbaceo_mua = np.array([94,116,253])
+paramo_herbaceo_poa = np.array([94,97,253])
+pasto_cultivado = np.array([97,77,253])
+pasto_cultivado_arboles = np.array([96,50,253])
+perejil = np.array([90,24,253])
+pino = np.array([116,18,253])
+quinua = np.array([142,25,253])
+red_viaria = np.array([166,21,253])
+remolacha = np.array([187,23,253])
+rio_doble = np.array([208,28,253])
+tierra_agricola_sin_cultivo = np.array([228,29,253])
+tomate_rinon = np.array([248,34,252])
+#trigo = np.array([255,40,252])
+urbano = np.array([255,40,226])
+vegetacion_herbacea_humedal_mua = np.array([255,26,196])
+#vegetacion_herbacea_humeda_mea = np.array([255, 25, 167])
+vegetacion_herbacea_humeda_mua = np.array([255,39,139])
+#vegetacion_herbacea_seca_mua = np.array([255,31,110])
+vertedero_basura = np.array([255,26,81])
+zanahoria_amarilla = np.array([255,35,52])
+#paramo_arbustivo_poa = np.array([255,43,24])
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == acelga,axis=-1)] = 1
+    #label_seg[np.all(label == afloramiento_rocoso,axis=-1)] = 2
+    #label_seg[np.all(label == albarrada_reservorio,axis=-1)] = 3
+    label_seg[np.all(label == alcachofa,axis=-1)] = 2
+    label_seg[np.all(label == alfalfa,axis=-1)] = 3
+    label_seg[np.all(label == alfalfa_maiz,axis=-1)] = 4
+    label_seg[np.all(label == area_pro_erosion,axis=-1)] = 5
+    label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 6
+    label_seg[np.all(label == area_erosionada,axis=-1)] = 7
+    label_seg[np.all(label == arveja,axis=-1)] = 8
+    label_seg[np.all(label == avena_forrajera,axis=-1)] = 9
+    label_seg[np.all(label == banco_arena,axis=-1)] = 10
+    label_seg[np.all(label == bosque_humedo_mea,axis=-1)] = 11
+    label_seg[np.all(label == bosque_humedo_mua,axis=-1)] = 12
+    label_seg[np.all(label == bosque_humedo_poa,axis=-1)] = 13
+    label_seg[np.all(label == brocoli,axis=-1)] = 14
+    label_seg[np.all(label == cantera,axis=-1)] = 15
+    label_seg[np.all(label == cebada,axis=-1)] = 16
+    label_seg[np.all(label == cebolla_blanca,axis=-1)] = 17
+    label_seg[np.all(label == cebolla_colorada,axis=-1)] = 18
+    label_seg[np.all(label == cementerio,axis=-1)] = 19
+    label_seg[np.all(label == centeno,axis=-1)] = 20
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 21
+    label_seg[np.all(label == chocho,axis=-1)] = 22
+    label_seg[np.all(label == cilantro,axis=-1)] = 23
+    label_seg[np.all(label == col,axis=-1)] = 24
+    label_seg[np.all(label == coliflor,axis=-1)] = 25
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 28
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 26
+    label_seg[np.all(label == complejo_recreacional,axis=-1)] = 27
+    label_seg[np.all(label == eucalipto,axis=-1)] = 28
+    #label_seg[np.all(label == frejol,axis=-1)] = 29
+    label_seg[np.all(label == haba,axis=-1)] = 29
+    label_seg[np.all(label == lago_laguna,axis=-1)] = 30
+    label_seg[np.all(label == lechuga,axis=-1)] = 31
+    label_seg[np.all(label == maiz,axis=-1)] = 32
+    label_seg[np.all(label == maiz_frejol,axis=-1)] = 33
+    label_seg[np.all(label == manzanilla,axis=-1)] = 34
+    label_seg[np.all(label == matorral_humedo_mea,axis=-1)] = 35
+    label_seg[np.all(label == matorral_humedo_mua,axis=-1)] = 36
+    label_seg[np.all(label == matorral_humedo_poa,axis=-1)] = 37
+    label_seg[np.all(label == melloco,axis=-1)] = 38
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 39
+    label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 40
+    label_seg[np.all(label == miscelaneo_hortaliza,axis=-1)] = 41
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 42
+    label_seg[np.all(label == nabo,axis=-1)] = 43
+    label_seg[np.all(label == oca,axis=-1)] = 44
+    label_seg[np.all(label == papa,axis=-1)] = 45
+    label_seg[np.all(label == papa_haba,axis=-1)] = 46
+    label_seg[np.all(label == paramo_herbaceo_mea,axis=-1)] = 47
+    label_seg[np.all(label == paramo_herbaceo_mua,axis=-1)] = 48
+    label_seg[np.all(label == paramo_herbaceo_poa,axis=-1)] = 49
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 50
+    label_seg[np.all(label == pasto_cultivado_arboles,axis=-1)] = 51
+    label_seg[np.all(label == perejil,axis=-1)] = 52
+    label_seg[np.all(label == pino,axis=-1)] = 53
+    label_seg[np.all(label == quinua,axis=-1)] = 54
+    label_seg[np.all(label == red_viaria,axis=-1)] = 55
+    label_seg[np.all(label == remolacha,axis=-1)] = 56
+    label_seg[np.all(label == rio_doble,axis=-1)] = 57
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 58
+    label_seg[np.all(label == tomate_rinon,axis=-1)] = 59
+    #label_seg[np.all(label == trigo,axis=-1)] = 64
+    label_seg[np.all(label == urbano,axis=-1)] = 60
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 61
+    #label_seg[np.all(label == vegetacion_herbacea_humeda_mea,axis=-1)] = 68
+    label_seg[np.all(label == vegetacion_herbacea_humeda_mua,axis=-1)] = 62
+    #label_seg[np.all(label == vegetacion_herbacea_seca_mua,axis=-1)] = 70     
+    label_seg[np.all(label == vertedero_basura,axis=-1)] = 63
+    label_seg[np.all(label == zanahoria_amarilla,axis=-1)] = 64
+    #label_seg[np.all(label == paramo_arbustivo_poa,axis=-1)] = 73
+
+    
+
+    
+    
+    label_seg = label_seg[:,:,0]  #Just take the first channel, no need for all 3 channels
+    
+    return label_seg
+
+
+labels = []
+for i in range(mask_dataset.shape[0]):
+    #mask_dataset[i] = mask_dataset[i].astype(np.uint8) 
+    label = rgb_to_2D_label(mask_dataset[i]) ##Evaluate within each tile pixel with specific value
+    labels.append(label)   ##It replaces the value of a pixel to a given integer 
+
+labels = np.array(labels)   
+labels = np.expand_dims(labels, axis=3) 
+
+print("Unique labels in label dataset are: ", np.unique(labels))
+
+############### COLTA RGB(8,7,6) RESSO 2.37 ###############
+
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+unlabeled = np.array([0,0,0])
+acelga = np.array([189,190,190])
+#afloramiento_rocoso = np.array([205, 176, 167])
+albarrada_reservorio = np.array([218,162,145])
+alcachofa = np.array([228,147,123])
+alfalfa = np.array([236,132,102])
+alfalfa_maiz = np.array([243,114,80])
+area_pro_erosion = np.array([249,95,56])
+area_pro_urbanizacion = np.array([253,68,38])
+area_erosionada = np.array([255,47,24])
+arveja = np.array([254,72,26])
+avena_forrajera = np.array([254,94,27])
+banco_arena = np.array([255,113,27])
+bosque_humedo_mea = np.array([253,129,20])
+bosque_humedo_mua = np.array([255,144,13])
+bosque_humedo_poa = np.array([252,159,17])
+brocoli = np.array([252,172,26])
+cantera = np.array([250,185,33])
+cebada = np.array([250,194,35])
+cebolla_blanca = np.array([249,204,33])
+cebolla_colorada = np.array([249,213,28])
+cementerio = np.array([248,222,25])
+centeno = np.array([247,231,30])
+centro_poblado = np.array([245,240,38])
+chocho = np.array([244,249,42])
+cilantro = np.array([235,253,41])
+col = np.array([213,254,41])
+coliflor = np.array([189,254,41])
+#complejo_educacional = np.array([163,254,40])
+complejo_industrial = np.array([133,254,39])
+complejo_recreacional = np.array([92,254,38])
+eucalipto = np.array([26,254,37])
+#frejol = np.array([0,252,34])
+haba = np.array([0,252,34])
+lago_laguna = np.array([17,254,37])
+lechuga = np.array([86,254,37])
+maiz = np.array([129,254,39])
+maiz_frejol = np.array([160,254,40])
+manzanilla = np.array([186,254,41])
+matorral_humedo_mea = np.array([210,254,41])
+matorral_humedo_mua = np.array([233,253,41])
+matorral_humedo_poa = np.array([24,247,254])
+melloco = np.array([20,238,254])
+miscelaneo_cereales = np.array([39,228,254])
+miscelaneo_ciclo_corto = np.array([35,219,254])
+miscelaneo_hortaliza = np.array([40,210,253])
+miscelaneo_indiferenciado = np.array([42,200,253])
+nabo = np.array([50,191,253])
+oca = np.array([46,182,253])
+papa = np.array([67,168,254])
+papa_haba = np.array([83,151,253])
+paramo_herbaceo_mea = np.array([87,133,253])
+paramo_herbaceo_mua = np.array([94,116,253])
+paramo_herbaceo_poa = np.array([94,97,253])
+pasto_cultivado = np.array([97,77,253])
+pasto_cultivado_arboles = np.array([96,50,253])
+perejil = np.array([90,24,253])
+pino = np.array([116,18,253])
+quinua = np.array([142,25,253])
+red_viaria = np.array([166,21,253])
+remolacha = np.array([187,23,253])
+rio_doble = np.array([208,28,253])
+tierra_agricola_sin_cultivo = np.array([228,29,253])
+tomate_rinon = np.array([248,34,252])
+#trigo = np.array([255,40,252])
+urbano = np.array([255,40,226])
+vegetacion_herbacea_humedal_mua = np.array([255,26,196])
+#vegetacion_herbacea_humeda_mea = np.array([255, 25, 167])
+vegetacion_herbacea_humeda_mua = np.array([255,39,139])
+#vegetacion_herbacea_seca_mua = np.array([255,31,110])
+vertedero_basura = np.array([255,26,81])
+zanahoria_amarilla = np.array([255,35,52])
+#paramo_arbustivo_poa = np.array([255,43,24])
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == acelga,axis=-1)] = 1
+    #label_seg[np.all(label == afloramiento_rocoso,axis=-1)] = 2
+    label_seg[np.all(label == albarrada_reservorio,axis=-1)] = 2
+    label_seg[np.all(label == alcachofa,axis=-1)] = 3
+    label_seg[np.all(label == alfalfa,axis=-1)] = 4
+    label_seg[np.all(label == alfalfa_maiz,axis=-1)] = 5
+    label_seg[np.all(label == area_pro_erosion,axis=-1)] = 6
+    label_seg[np.all(label == area_pro_urbanizacion,axis=-1)] = 7
+    label_seg[np.all(label == area_erosionada,axis=-1)] = 8
+    label_seg[np.all(label == arveja,axis=-1)] = 9
+    label_seg[np.all(label == avena_forrajera,axis=-1)] = 10
+    label_seg[np.all(label == banco_arena,axis=-1)] = 11
+    label_seg[np.all(label == bosque_humedo_mea,axis=-1)] = 12
+    label_seg[np.all(label == bosque_humedo_mua,axis=-1)] = 13
+    label_seg[np.all(label == bosque_humedo_poa,axis=-1)] = 14
+    label_seg[np.all(label == brocoli,axis=-1)] = 15
+    label_seg[np.all(label == cantera,axis=-1)] = 16
+    label_seg[np.all(label == cebada,axis=-1)] = 17
+    label_seg[np.all(label == cebolla_blanca,axis=-1)] = 18
+    label_seg[np.all(label == cebolla_colorada,axis=-1)] = 19
+    label_seg[np.all(label == cementerio,axis=-1)] = 20
+    label_seg[np.all(label == centeno,axis=-1)] = 21
+    label_seg[np.all(label == centro_poblado,axis=-1)] = 22
+    label_seg[np.all(label == chocho,axis=-1)] = 23
+    label_seg[np.all(label == cilantro,axis=-1)] = 24
+    label_seg[np.all(label == col,axis=-1)] = 25
+    label_seg[np.all(label == coliflor,axis=-1)] = 26
+    #label_seg[np.all(label == complejo_educacional,axis=-1)] = 28
+    label_seg[np.all(label == complejo_industrial,axis=-1)] = 27
+    label_seg[np.all(label == complejo_recreacional,axis=-1)] = 28
+    label_seg[np.all(label == eucalipto,axis=-1)] = 29
+    #label_seg[np.all(label == frejol,axis=-1)] = 29
+    label_seg[np.all(label == haba,axis=-1)] = 30
+    label_seg[np.all(label == lago_laguna,axis=-1)] = 31
+    label_seg[np.all(label == lechuga,axis=-1)] = 32
+    label_seg[np.all(label == maiz,axis=-1)] = 33
+    label_seg[np.all(label == maiz_frejol,axis=-1)] = 34
+    label_seg[np.all(label == manzanilla,axis=-1)] = 35
+    label_seg[np.all(label == matorral_humedo_mea,axis=-1)] = 36
+    label_seg[np.all(label == matorral_humedo_mua,axis=-1)] = 37
+    label_seg[np.all(label == matorral_humedo_poa,axis=-1)] = 38
+    label_seg[np.all(label == melloco,axis=-1)] = 39
+    label_seg[np.all(label == miscelaneo_cereales,axis=-1)] = 40
+    label_seg[np.all(label == miscelaneo_ciclo_corto,axis=-1)] = 41
+    label_seg[np.all(label == miscelaneo_hortaliza,axis=-1)] = 42
+    label_seg[np.all(label == miscelaneo_indiferenciado,axis=-1)] = 43
+    label_seg[np.all(label == nabo,axis=-1)] = 44
+    label_seg[np.all(label == oca,axis=-1)] = 45
+    label_seg[np.all(label == papa,axis=-1)] = 46
+    label_seg[np.all(label == papa_haba,axis=-1)] = 47
+    label_seg[np.all(label == paramo_herbaceo_mea,axis=-1)] = 48
+    label_seg[np.all(label == paramo_herbaceo_mua,axis=-1)] = 49
+    label_seg[np.all(label == paramo_herbaceo_poa,axis=-1)] = 50
+    label_seg[np.all(label == pasto_cultivado,axis=-1)] = 51
+    label_seg[np.all(label == pasto_cultivado_arboles,axis=-1)] = 52
+    label_seg[np.all(label == perejil,axis=-1)] = 53
+    label_seg[np.all(label == pino,axis=-1)] = 54
+    label_seg[np.all(label == quinua,axis=-1)] = 55
+    label_seg[np.all(label == red_viaria,axis=-1)] = 56
+    label_seg[np.all(label == remolacha,axis=-1)] = 57
+    label_seg[np.all(label == rio_doble,axis=-1)] = 58
+    label_seg[np.all(label == tierra_agricola_sin_cultivo,axis=-1)] = 59
+    label_seg[np.all(label == tomate_rinon,axis=-1)] = 60
+    #label_seg[np.all(label == trigo,axis=-1)] = 64
+    label_seg[np.all(label == urbano,axis=-1)] = 61
+    label_seg[np.all(label == vegetacion_herbacea_humedal_mua,axis=-1)] = 62
+    #label_seg[np.all(label == vegetacion_herbacea_humeda_mea,axis=-1)] = 68
+    label_seg[np.all(label == vegetacion_herbacea_humeda_mua,axis=-1)] = 63
+    #label_seg[np.all(label == vegetacion_herbacea_seca_mua,axis=-1)] = 70     
+    label_seg[np.all(label == vertedero_basura,axis=-1)] = 64
+    label_seg[np.all(label == zanahoria_amarilla,axis=-1)] = 65
+    #label_seg[np.all(label == paramo_arbustivo_poa,axis=-1)] = 73
+
+############### LABELING DEFINITION WITH RGB VALUES #############
+
+############### CATEGORIAS REDUCIDAS #############
+
+
+unlabeled = np.array([0,0,0])
+cultivo = np.array([189,190,190])
+vegetacion_herbacea = np.array([38,155,0])
+infraestructura = np.array([250,183,33])
+bosque = np.array([242,254,42])
+pasto = np.array([0,252,34])
+plantacion_forestal = np.array([8,252,253])
+matorral = np.array([51,179,253])
+cuerpo_agua = np.array([88,19,252])
+paramo = np.array([255,39,252])
+invernadero = np.array([255,43,24])
+
+
+
+def rgb_to_2D_label(label):
+    """
+    ##Se reemplazan los valores RGB a valores enteros para ser usados como etiquetas
+##Se evalua dentro de cada tesela pixeles que tengan esos pixeles con valores RGB y el valor del pixel
+## se reemplazan por un entero
+    Replaces RGB values to integer values to be used as labels 
+    """
+    
+    label_seg = np.zeros(label.shape,dtype=np.uint8)
+    label_seg[label_seg == unlabeled] = 0
+    label_seg[np.all(label == cultivo,axis=-1)] = 1
+    label_seg[np.all(label == vegetacion_herbacea,axis=-1)] = 2
+    label_seg[np.all(label == infraestructura,axis=-1)] = 3
+    label_seg[np.all(label == bosque,axis=-1)] = 4
+    label_seg[np.all(label == pasto,axis=-1)] = 5
+    label_seg[np.all(label == plantacion_forestal,axis=-1)] = 6
+    label_seg[np.all(label == matorral,axis=-1)] = 7
+    label_seg[np.all(label == cuerpo_agua,axis=-1)] = 8
+    label_seg[np.all(label == paramo,axis=-1)] = 9
+    label_seg[np.all(label == invernadero,axis=-1)] = 10

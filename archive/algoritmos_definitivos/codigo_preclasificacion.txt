@@ -1,0 +1,101 @@
+def reemplazar_campo(campo1):
+    if "pasto" in campo1.lower():  
+        return "PASTO"
+    elif "matorral" in campo1.lower():  
+        return "MATORRAL"
+    elif "vegetacion arbustiva" in campo1.lower():  
+        return "MATORRAL"
+    elif "bosque" in campo1.lower():  
+        return "BOSQUE"
+    elif "manglar" in campo1.lower():  
+        return "BOSQUE"
+    elif "herbaceo" in campo1.lower():  
+        return "PARAMO"    
+    elif "arbustivo" in campo1.lower():  
+        return "PARAMO"
+    elif "cipres" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "eucalipto" in campo1.lower():  
+        return "PLANTACION FORESTAL"    
+    elif "pino" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "pinon" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "roble" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "saman" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "teca" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "caoba" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "cedro" in campo1.lower():  
+        return "PLANTACION FORESTAL"
+    elif "urbano" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "urbanizacion" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "bypass" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "campamento" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "canal" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "cantera" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "casa de hacienda" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "complejo" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "granja" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "deposito" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "establo" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "estacion" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "gasolinera" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "ladrillera" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "piscicola" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "piscina" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "pista" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "planta" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "playa" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "red" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "hipodromo" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "relleno" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "subestacion" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "vertedero" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "centro poblado" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "cementerio" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "centro" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "zona de pesaje" in campo1.lower():  
+        return "INFRAESTRUCTURA"
+    elif "vegetacion herbacea" in campo1.lower():  
+        return "VEGETACION HERBACEA"
+    elif "afloramiento" in campo1.lower():  
+        return "SUELO AEREAL"
+    elif "erosion" in campo1.lower():  
+        return "SUELO AEREAL"
+    elif "erosionada" in campo1.lower():  
+        return "SUELO AEREAL"
+    elif "banco de arena" in campo1.lower():  
+        return "SUELO AEREAL"
+    else:
+        return "CULTIVO"

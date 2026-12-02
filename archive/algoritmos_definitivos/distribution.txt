@@ -1,0 +1,208 @@
+############### DISTRIBUTION ALL Z1  ###############
+
+zeros_count = 0
+albarrada_count = 0
+area_inundacion_count = 0
+area_pro_erosion_count = 0
+area_pro_urbanizacion_count = 0
+arroz_count = 0
+balsa_count = 0
+bambu_count = 0
+banano_count = 0
+banco_arena_count = 0
+barbecho_count = 0
+bosque_hmea_count = 0
+bosque_hmua_count = 0
+bosque_hpoa_count = 0
+bosque_nativo_count = 0
+bosque_smea_count = 0
+bosque_smua_count = 0
+bosque_spoa_count = 0
+cacao_count = 0
+cacao_cafe_count = 0
+cacao_platano_count = 0
+cafe_count = 0
+camaronera_count = 0
+campamento_empresarial_count = 0
+cana_azucar_artesanal_count = 0
+cana_azucar_industrial_count = 0
+cantera_count = 0
+casa_hacienda_count = 0
+cementerio_count = 0
+centro_acopio_count = 0
+centro_poblado_count = 0
+complejo_aeroportuario_count = 0
+complejo_comercial_count = 0
+complejo_educacional_count = 0
+complejo_industrial_count = 0
+complejo_militar_count = 0
+complejo_recreacional_count = 0
+complejo_religioso_count = 0
+complejo_termoelectrico_count = 0
+frejol_count = 0
+granja_avicola_count = 0
+granja_porcina_count = 0
+guadua_count = 0
+lago_laguna_count = 0
+limon_count = 0
+maiz_frejol_count = 0
+maiz_amarillo_duro_count = 0
+mandarina_count = 0
+manglar_mua_count = 0
+manglar_poa_count = 0
+mango_count = 0
+mani_count = 0
+matorral_hmea_count = 0
+matorral_hmua_count = 0
+matorral_hpoa_count = 0
+matorral_smea_count = 0
+matorral_smua_count = 0
+matorral_spoa__count = 0
+melina_count = 0
+mina_count = 0
+miscelaneo_cereales = 0
+miscelaneo_ciclo_corto_count = 0
+miscelaneo_frutales_count = 0
+miscelaneo_maiz_pasto_cultivado_count = 0
+miscelaneo_forestal_count = 0
+miscelaneo_indiferenciado_count = 0
+pachaco_count = 0
+palma_aceitera_count = 0
+pasto_cultivado_count = 0
+pasto_con_arboles_count = 0
+pasto_con_frutales_count = 0
+pasto_con_maiz_count = 0
+piladora_count = 0
+pimiento_count = 0
+piscina_oxidacion_count = 0
+pitahaya_count = 0
+planta_compostaje_count = 0
+planta_trituracion_agregados_count = 0
+platano_count = 0
+red_viaria_count = 0
+relleno_sanitario_count = 0
+rio_doble_count = 0
+saman_count = 0
+silo_count = 0
+tamarindo_count = 0
+teca_count = 0
+tierra_agricola_sin_cultivo_count = 0
+urbano_count = 0
+uva_count = 0
+vegetación_arbustiva_count = 0
+vegetacion_herbacea_humedal_mea_count = 0
+vegetacion_herbacea_humedal_mua_count = 0
+vegetacion_herbacea_hmea_count = 0
+vegetacion_herbacea_hmua_count = 0
+vegetacion_herbacea_hpoa_count = 0
+vegetacion_herbacea_smea_count = 0
+vegetacion_herbacea_smua_count = 0
+vegetacion_herbacea_spoa_count = 0
+vertedero_basura_count = 0
+
+
+# %%
+for f1 in files:
+    ##print(f1)
+    img = rasterio.open(f1).read()
+    img = img.transpose((1, 2, 0))
+    img = img.astype(np.uint8)
+    zeros_count += np.count_nonzero((img == [0, 0, 0]).all(axis=2))
+    albarrada_count += np.count_nonzero((img == [74, 159, 198]).all(axis=2))
+    area_inundacion_count  += np.count_nonzero((img == [238, 227, 141]).all(axis=2))   
+    area_pro_erosion_count += np.count_nonzero((img == [111, 169, 145]).all(axis=2))
+    area_pro_urbanizacion_count += np.count_nonzero((img == [251, 155, 165]).all(axis=2))
+    arroz_count += np.count_nonzero((img == [78, 135, 192]).all(axis=2))
+    balsa_count += np.count_nonzero((img == [158, 95, 83]).all(axis=2))
+    bambu_count += np.count_nonzero((img == [93, 89, 167]).all(axis=2))
+    banano_count += np.count_nonzero((img == [234, 197, 139]).all(axis=2))
+    banco_arena_count += np.count_nonzero((img == [197, 194, 88]).all(axis=2))
+    barbecho_count += np.count_nonzero((img == [57, 130, 133]).all(axis=2))
+    bosque_hmea_count += np.count_nonzero((img == [135, 127, 244]).all(axis=2))
+    bosque_hmua_count += np.count_nonzero((img == [51, 141, 50]).all(axis=2))
+    bosque_hpoa_count += np.count_nonzero((img == [67, 182, 126]).all(axis=2))
+    bosque_nativo_count += np.count_nonzero((img == [98, 58, 153]).all(axis=2))
+    bosque_smea_count += np.count_nonzero((img == [246, 144, 88]).all(axis=2))
+    bosque_smua_count += np.count_nonzero((img == [129, 196, 246]).all(axis=2))
+    bosque_spoa_count += np.count_nonzero((img == [102, 162, 171]).all(axis=2))
+    cacao_count += np.count_nonzero((img == [60, 61, 151]).all(axis=2))
+    cacao_cafe_count += np.count_nonzero((img == [90, 89, 244]).all(axis=2))
+    cacao_platano_count += np.count_nonzero((img == [187, 165, 250]).all(axis=2))
+    cafe_count += np.count_nonzero((img == [131, 54, 89]).all(axis=2))
+    camaronera_count += np.count_nonzero((img == [99, 205, 127]).all(axis=2))
+    campamento_empresarial_count+= np.count_nonzero((img == [144, 139, 233]).all(axis=2))
+    cana_azucar_artesanal_count += np.count_nonzero((img == [181, 243, 91]).all(axis=2))
+    cana_azucar_industrial_count += np.count_nonzero((img == [102, 110, 161]).all(axis=2))
+    cantera_count += np.count_nonzero((img == [61, 136, 81]).all(axis=2))
+    casa_hacienda_count += np.count_nonzero((img == [233, 150, 182]).all(axis=2))
+    cementerio_count += np.count_nonzero((img == [178, 109, 183]).all(axis=2))
+    centro_acopio_count += np.count_nonzero((img == [169, 124, 227]).all(axis=2))
+    centro_poblado_count += np.count_nonzero((img == [129, 96, 87]).all(axis=2))
+    complejo_aeroportuario_count += np.count_nonzero((img == [208, 154, 248]).all(axis=2))
+    complejo_comercial_count += np.count_nonzero((img == [232, 108, 136]).all(axis=2))
+    complejo_educacional_count += np.count_nonzero((img == [171, 155, 101]).all(axis=2))
+    complejo_industrial_count += np.count_nonzero((img == [220, 177, 92]).all(axis=2))
+    complejo_militar_count += np.count_nonzero((img == [115, 150, 181]).all(axis=2))
+    complejo_recreacional_count += np.count_nonzero((img == [187, 230, 132]).all(axis=2))
+    complejo_religioso_count += np.count_nonzero((img == [92, 140, 63]).all(axis=2))
+    complejo_termoelectrico_count += np.count_nonzero((img == [238, 163, 151]).all(axis=2))
+    frejol_count += np.count_nonzero((img == [245, 89, 149]).all(axis=2))
+    granja_avicola_count += np.count_nonzero((img == [89, 248, 172]).all(axis=2))
+    granja_porcina_count += np.count_nonzero((img == [204, 128, 78]).all(axis=2))
+    guadua_count += np.count_nonzero((img == [71, 105, 129]).all(axis=2))
+    lago_laguna_count += np.count_nonzero((img == [93, 89, 167]).all(axis=2))
+    limon_count += np.count_nonzero((img == [160, 67, 178]).all(axis=2))
+    maiz_frejol_count += np.count_nonzero((img == [69, 193, 202]).all(axis=2))
+    maiz_amarillo_duro_count += np.count_nonzero((img == [141, 107, 51]).all(axis=2))
+    mandarina_count += np.count_nonzero((img == [151, 226, 241]).all(axis=2))
+    manglar_mua_count += np.count_nonzero((img == [231, 249, 153]).all(axis=2))
+    manglar_poa_count += np.count_nonzero((img == [155, 133, 64]).all(axis=2))
+    mango_count += np.count_nonzero((img == [109, 215, 99]).all(axis=2))
+    mani_count += np.count_nonzero((img == [81, 185, 168]).all(axis=2))
+    matorral_hmea_count += np.count_nonzero((img == [174, 108, 141]).all(axis=2))
+    matorral_hmua_count += np.count_nonzero((img == [234, 126, 231]).all(axis=2))
+    matorral_hpoa_count += np.count_nonzero((img == [194, 68, 115]).all(axis=2))
+    matorral_smea_count += np.count_nonzero((img == [122, 70, 201]).all(axis=2))
+    matorral_smua_count += np.count_nonzero((img == [167, 251, 168]).all(axis=2))
+    matorral_spoa__count += np.count_nonzero((img == [244, 117, 115]).all(axis=2))
+    melina_count += np.count_nonzero((img == [236, 126, 185]).all(axis=2))
+    mina_count += np.count_nonzero((img == [129, 70, 79]).all(axis=2))
+    miscelaneo_cereales += np.count_nonzero((img == [140, 216, 121]).all(axis=2))
+    miscelaneo_ciclo_corto_count += np.count_nonzero((img == [97, 181, 93]).all(axis=2))
+    miscelaneo_frutales_count += np.count_nonzero((img == [118, 85, 141]).all(axis=2))
+    miscelaneo_maiz_pasto_cultivado_count += np.count_nonzero((img == [244, 168, 90]).all(axis=2))
+    miscelaneo_forestal_count += np.count_nonzero((img == [147, 79, 131]).all(axis=2))
+    miscelaneo_indiferenciado_count += np.count_nonzero((img == [250, 90, 123]).all(axis=2))
+    pachaco_count += np.count_nonzero((img == [235, 156, 220]).all(axis=2))
+    palma_aceitera_count += np.count_nonzero((img == [48, 79, 128]).all(axis=2))
+    pasto_cultivado_count += np.count_nonzero((img == [213, 232, 105]).all(axis=2))
+    pasto_con_arboles_count += np.count_nonzero((img == [137, 136, 49]).all(axis=2))
+    pasto_con_frutales_count += np.count_nonzero((img == [197, 115, 231]).all(axis=2))
+    pasto_con_maiz_count += np.count_nonzero((img == [140, 71, 49]).all(axis=2))
+    piladora_count += np.count_nonzero((img == [193, 102, 121]).all(axis=2))
+    pimiento_count += np.count_nonzero((img == [144, 182, 118]).all(axis=2))
+    piscina_oxidacion_count += np.count_nonzero((img == [163, 189, 99]).all(axis=2))
+    pitahaya_count += np.count_nonzero((img == [151, 128, 192]).all(axis=2))
+    planta_compostaje_count += np.count_nonzero((img == [107, 128, 76]).all(axis=2))
+    planta_trituracion_agregados_count += np.count_nonzero((img == [128, 238, 232]).all(axis=2))
+    platano_count += np.count_nonzero((img == [54, 129, 107]).all(axis=2))
+    red_viaria_count += np.count_nonzero((img == [158, 54, 67]).all(axis=2))
+    relleno_sanitario_count += np.count_nonzero((img == [205, 70, 71]).all(axis=2))
+    rio_doble_count += np.count_nonzero((img == [237, 87, 237]).all(axis=2))
+    saman_count += np.count_nonzero((img == [202, 75, 164]).all(axis=2))
+    silo_count += np.count_nonzero((img == [128, 198, 143]).all(axis=2))
+    tamarindo_count += np.count_nonzero((img == [197, 69, 189]).all(axis=2))
+    teca_count += np.count_nonzero((img == [192, 135, 129]).all(axis=2))
+    tierra_agricola_sin_cultivo_count += np.count_nonzero((img == [129, 229, 196]).all(axis=2))
+    urbano_count += np.count_nonzero((img == [186, 103, 244]).all(axis=2))
+    uva_count += np.count_nonzero((img == [238, 218, 97]).all(axis=2))
+    vegetación_arbustiva_count += np.count_nonzero((img == [129, 166, 251]).all(axis=2))
+    vegetacion_herbacea_humedal_mea_count += np.count_nonzero((img == [139, 250, 109]).all(axis=2))
+    vegetacion_herbacea_humedal_mua_count += np.count_nonzero((img == [148, 187, 70]).all(axis=2))
+    vegetacion_herbacea_hmea_count += np.count_nonzero((img == [129, 90, 185]).all(axis=2))
+    vegetacion_herbacea_hmua_count += np.count_nonzero((img == [199, 102, 91]).all(axis=2))
+    vegetacion_herbacea_hpoa_count += np.count_nonzero((img == [146, 51, 134]).all(axis=2))
+    vegetacion_herbacea_smea_count += np.count_nonzero((img == [170, 130, 98]).all(axis=2))
+    vegetacion_herbacea_smua_count += np.count_nonzero((img == [87, 115, 203]).all(axis=2))
+    vegetacion_herbacea_spoa_count += np.count_nonzero((img == [184, 139, 63]).all(axis=2))
+    vertedero_basura_count += np.count_nonzero((img == [86, 98, 222]).all(axis=2))
